@@ -1,0 +1,41 @@
+body {
+    font-family: sans-serif;
+    background-color: hsl(63, 74%, 94%);
+    margin: 0;
+    padding: 20px;
+}
+
+textarea {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.chat-container {
+    border: 1px solid #ddd;
+    padding: 20px;
+    height: 400px;
+    overflow-y: scroll;
+}
+
+.chat-history {
+    margin-bottom: 20px;
+}
+
+.message {
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.user-message {
+    background-color: #eee;
+    align-self: flex-start;
+}
+
+.bot-message {
+    background-color: #ddd;
+    align-self: flex-end;
+}
